@@ -4,3 +4,4 @@ Welcome to the U CRM Billing Installation guide. New U CRM Billing can be deploy
 * [[Install on Ubuntu|install-on-ubuntu]]
 * [[Install on Debian|install-on-debian]] 
 * [[Install on Windows|install-on-windows]] 
+* [[Other|install-on-other]] 
