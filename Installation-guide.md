@@ -27,6 +27,6 @@ _Note: By default, the installation script ensures that the application data (da
 
 When done the U CRM Billing can be found at http://localhost:8080
 
-## Windows
+## Windows, OS X
 
-## Other
+Unfortunately, Docker does not provide full support for these systems. Thus we can't ensure smooth backups and upgrades.
