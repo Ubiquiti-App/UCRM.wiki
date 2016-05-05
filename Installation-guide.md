@@ -29,4 +29,4 @@ When done the U CRM Billing can be found at http://localhost:8080
 
 ## Windows, OS X
 
-Unfortunately, Docker does not provide full support for these systems. Thus we can't ensure smooth backups and upgrades.
+Unfortunately, Docker does not provide full support for these systems. Thus we can't ensure smooth backups and upgrades. At this moment we recommend to install VirtualBox with latest version of Ubuntu and then follow the Ubuntu instructions above.
