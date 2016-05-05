@@ -1,1 +1,2 @@
-Welcome to the billing wiki!
+[[ Installation guide ]]
+[[ Update guide ]]
