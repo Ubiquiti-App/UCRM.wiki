@@ -3,7 +3,7 @@
 Welcome to the U CRM Billing Installation guide. New U CRM Billing can be deployed as a local package on your own server. Please, choose your system and follow the instructions.
 
 ## Ubuntu
-Run this command to download and run the installation script which will install docker, pulls the U CRM Billing image and starts it.
+Run this command to install docker, pull the U CRM Billing image and start it.
 
 >$ `curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/ucrm_install_ubuntu.sh | sudo sh`
 
