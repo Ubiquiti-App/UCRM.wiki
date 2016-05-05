@@ -1,2 +1,2 @@
-[[ Installation guide ]]
+[[ Installation guide ]]  
 [[ Update guide ]]
