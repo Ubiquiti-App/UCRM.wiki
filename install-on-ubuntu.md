@@ -1,3 +1,0 @@
-# Install on Ubuntu
-
-TBD
