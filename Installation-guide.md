@@ -1,5 +1,3 @@
-# Installation guide.
-
 Welcome to the U CRM Billing Installation guide. New U CRM Billing can be deployed as a docker image on your own server. Please, choose your system and follow the instructions.
 
 ## Ubuntu
