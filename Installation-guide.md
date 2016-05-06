@@ -5,7 +5,7 @@ Run this command to install docker, pull the U CRM Billing image and start it.
 
     curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/ucrm_install_ubuntu.sh | sudo sh
 
-_Note: By default, the installation script ensures that the application data (database, pictures, invoices, etc.) will be stored outside the docker container. This will enable you to backup that data and also to upgrade to newer version with a single command._
+_Note: By default, the installation script ensures that the application data (database, pictures, invoices, etc.) will be stored outside the docker container (/home/ucrm/postgres and /home/ucrm/data). This will enable you to backup that data and also to upgrade to newer version with a single command. _
 
 When done the U CRM Billing can be found at http://localhost:8080
 
@@ -18,7 +18,7 @@ Run these commands to download and run the installation script which will instal
     apt-get install curl -y
     curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/ucrm_install_debian.sh | sh
 
-_Note: By default, the installation script ensures that the application data (database, pictures, invoices, etc.) will be stored outside the docker container. This will enable you to backup that data and also to upgrade to newer version with a single command._
+_Note: By default, the installation script ensures that the application data (database, pictures, invoices, etc.) will be stored outside the docker container (/home/ucrm/postgres and /home/ucrm/data). This will enable you to backup that data and also to upgrade to newer version with a single command._
 
 When done the U CRM Billing can be found at http://localhost:8080
 
