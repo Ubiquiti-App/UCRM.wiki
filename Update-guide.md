@@ -6,10 +6,12 @@ If you have PostgreSQL data in container, this script will try to extract it out
 
 Run this command as user with enabled `sudo`, in the location of `docker-compose.yml` file (probably `/home/ucrm`).
 
+    cd /home/ucrm
     curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/update.sh | sudo sh
 
 ## Debian 8.4
 
 Run this command as root, in the location of `docker-compose.yml` file (probably `/home/ucrm`).
 
+    /home/ucrm
     curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/update.sh | sh
