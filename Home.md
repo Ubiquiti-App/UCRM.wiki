@@ -1,2 +1,4 @@
 [[ Installation guide ]]  
-[[ Update guide ]]
+[[ Update guide ]]  
+[[ Data backup ]]  
+[[ Uninstall guide ]]  
