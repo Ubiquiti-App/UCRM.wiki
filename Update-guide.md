@@ -1,4 +1,4 @@
-This script updates U CRM Billing docker containers to the latest version.
+This script updates UCRM docker containers to the latest version.
 
 If you have PostgreSQL data in container, this script will try to extract it out and create a new container with `volume` option in `docker-compose.yml`.
 
