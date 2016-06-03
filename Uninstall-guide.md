@@ -1,4 +1,4 @@
-This command will uninstall UCRM Billing docker image and containers.
+This command will uninstall UCRM docker image and containers.
 
 Run this command as user with enabled `sudo`, in the location of `docker-compose.yml` file (probably `/home/ucrm`).
 
