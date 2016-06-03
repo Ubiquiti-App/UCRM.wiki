@@ -7,4 +7,4 @@ For data backup, you must first pause the running containers. Go to directory, w
     sudo tar -cvjSf ucrm-postgres.tar.bz2 postgres
     docker-compose unpause
 
-This set of commands will create separate archives for U CRM data (e.g. invoice PDFs) and database.
+This set of commands will create separate archives for UCRM data (e.g. invoice PDFs) and database.
