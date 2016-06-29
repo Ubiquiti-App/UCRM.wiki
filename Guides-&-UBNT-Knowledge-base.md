@@ -1,0 +1,9 @@
+How to setup online payment gateways in UCRM
+https://help.ubnt.com/hc/en-us/articles/220251227--UCRM-Billing-Setting-Up-Online-Payment-Gateways
+
+How to setup your network in UCRM
+https://help.ubnt.com/hc/en-us/articles/219334487-UCRM-Billing-How-to-Setup-Network-Client-Services-and-Suspension
+https://help.ubnt.com/hc/en-us/articles/218890848-UCRM-Billing-Network-and-Suspend-Feature
+
+How to configure Firewall/NAT rules on routers
+https://help.ubnt.com/hc/en-us/articles/220161007-UCRM-Billing-Setting-up-Network-Devices
