@@ -4,11 +4,11 @@ Welcome to the UCRM Installation guide. New UCRM can be deployed as a docker ima
 
 Run this command to install docker, pull the UCRM image and start it.
 
-    curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/ucrm_install_ubuntu.sh | sudo sh
+    curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/install.sh | sudo sh
 
 _Note: By default, the installation script ensures that the application data (database, pictures, invoices, etc.) will be stored outside the docker container (/home/ucrm/postgres and /home/ucrm/data). This will enable you to backup that data and also to upgrade to newer version with a single command. _
 
-When done the UCRM can be found at http://localhost:8080
+When done the UCRM can be found at http://localhost
 
 ## Debian 8.4
 
@@ -17,11 +17,11 @@ Run these commands to download and run the installation script which will instal
     su root
     apt-get update
     apt-get install curl -y
-    curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/ucrm_install_debian.sh | sh
+    curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/install.sh | sh
 
 _Note: By default, the installation script ensures that the application data (database, pictures, invoices, etc.) will be stored outside the docker container (/home/ucrm/postgres and /home/ucrm/data). This will enable you to backup that data and also to upgrade to newer version with a single command._
 
-When done the UCRM can be found at http://localhost:8080
+When done the UCRM can be found at http://localhost
 
 ## Windows, OS X
 
