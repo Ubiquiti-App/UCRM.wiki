@@ -7,3 +7,6 @@
 
 ### How to configure Firewall/NAT rules on routers
 * https://help.ubnt.com/hc/en-us/articles/220161007-UCRM-Billing-Setting-up-Network-Devices
+
+### Usage of ports in docker container and UCRM settings
+https://help.ubnt.com/hc/en-us/articles/222250407
