@@ -1,3 +1,6 @@
+### Data migration guide from AirCRM to UCRM
+* https://help.ubnt.com/hc/en-us/articles/222450347-UCRM-Billing-How-to-Migrate-from-AirCRM-to-UCRM
+
 ### How to setup online payment gateways in UCRM
 * https://help.ubnt.com/hc/en-us/articles/220251227--UCRM-Billing-Setting-Up-Online-Payment-Gateways
 
