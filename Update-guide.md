@@ -13,5 +13,5 @@ Run this command as user with enabled `sudo`, in the location of `docker-compose
 
 Run this command as root, in the location of `docker-compose.yml` file (probably `/home/ucrm`).
 
-    /home/ucrm
+    cd /home/ucrm
     curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/update.sh | sh
