@@ -7,12 +7,12 @@ To use HTTPS protocol, you must provide UCRM app container with SSL certificate.
 `cd /home/ucrm`
 5. Afterwards, run `docker-compose restart` (as root), docker containers will then be restarted and HTTPS protocol enabled
 
-
 Note that the default https port is set automatically according to the other ports used by UCRM.
 If you are using ports 80/81 as _UCRM web port_ / _UCRM suspend port_, the https port will be set to 443
-If you are using ports 8080/8081 as _UCRM web port_ / _UCRM suspend port_, the https port will be set to 8443
+If you are using ports 8080/8081 as _UCRM web port_ / _UCRM suspend port_, the https port will be set to 8443.
 
 If you need to change this default port for https you can do it manually:
+
 1. Open your docker-compose.yml file. (Located at /home/ucrm)
 2. Edit the port to desired value
 3. Restart docker using `docker-compose restart` (as root)
