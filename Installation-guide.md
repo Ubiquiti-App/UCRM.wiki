@@ -9,7 +9,7 @@ Run this command to install docker, pull the UCRM image and start it.
 
 _Note: By default, the installation script ensures that the application data (database, pictures, invoices, encryption key, etc.) will be stored outside the docker container (/home/ucrm/postgres and /home/ucrm/data). This will enable you to backup that data and more importantly, this will enable you to perform any future UCRM upgrades without any data loss._
 
-When done the UCRM can be found at http://localhost
+When done the UCRM can be found at [http://localhost/](http://localhost/) or [http://localhost:8080/](http://localhost:8080/).
 
 ## Debian 8.4
 
@@ -22,7 +22,7 @@ Run these commands to download and run the installation script which will instal
 
 _Note: By default, the installation script ensures that the application data (database, pictures, invoices, encryption key, etc.) will be stored outside the docker container (/home/ucrm/postgres and /home/ucrm/data). This will enable you to backup that data and more importantly, this will enable you to perform any future UCRM upgrades without any data loss._
 
-When done the UCRM can be found at http://localhost
+When done the UCRM can be found at [http://localhost/](http://localhost/) or [http://localhost:8080/](http://localhost:8080/).
 
 ## Windows, OS X
 
