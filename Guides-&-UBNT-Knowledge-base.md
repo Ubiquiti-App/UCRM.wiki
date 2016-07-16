@@ -1,3 +1,6 @@
+### Setting up SSL Certificate
+* https://help.ubnt.com/hc/en-us/articles/222930528-UCRM-Billing-Setting-up-SSL-Certificate
+
 ### Data migration guide from AirCRM to UCRM
 * https://help.ubnt.com/hc/en-us/articles/222450347-UCRM-Billing-How-to-Migrate-from-AirCRM-to-UCRM
 
