@@ -4,7 +4,7 @@ UCRM data is stored in two locations:
 * /home/ucrm/data - images, pdf invoices, enctyption key
 * /home/ucrm/postgres - postgres database - all other ucrm entities such as clients, payments, etc..
 
-Note that if you want to migrate UCRM to another machine you need to migrate both data and postgres folders because some sensitive data stored in you posrgres database are encrypted using the key stored in ucrm/data/encryption/crypto.key
+**Note that if you want to migrate UCRM to another machine you need to migrate both data and postgres folders **because some sensitive data stored in you posrgres database are encrypted using the key stored in ucrm/data/encryption/crypto.key
 
 Note that backuping/migrating database can be also processed in UCRM app which may be easier for most users. See Settings > Tools > Database backup. Using this tool you can backup and restore the database without working with /home/ucrm/postgres
 
