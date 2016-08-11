@@ -1,5 +1,15 @@
-For data backup, you must first pause the running containers. Go to directory, where your docker-compose.yml is located (probably `/home/ucrm`). Then archive the data and save it somewhere safe and finally unpause the containers.
+This guide explains how to backup UCRM manually or how to migrate UCRM to another machine.
 
+UCRM data is stored in two locations:
+* /home/ucrm/data - images, pdf invoices, enctyption key
+* /home/ucrm/postgres - postgres database - all other ucrm entities such as clients, payments, etc..
+
+Note that if you want to migrate UCRM to another machine you need to migrate both data and postgres folders because some sensitive data stored in you posrgres database are encrypted using the key stored in ucrm/data/encryption/crypto.key
+
+Note that backuping/migrating database can be also processed in UCRM app which may be easier for most users. See Settings > Tools > Database backup. Using this tool you can backup and restore the database without working with /home/ucrm/postgres
+
+### How to backup UCRM data folders
+For data backup, you must first pause the running containers. Go to directory, where your docker-compose.yml is located (probably `/home/ucrm`). Then archive the data and save it somewhere safe and finally unpause the containers.
 
     # go to your UCRM home directory
     cd /home/ucrm
