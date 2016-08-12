@@ -5,7 +5,7 @@ UCRM data is stored in two locations:
 * /home/ucrm/postgres - postgres database - all other ucrm entities such as clients, payments, etc..
 
 ### What needs to be migrated
-**Note that if you want to migrate UCRM to another machine you need to migrate both data and postgres folders** because some sensitive data stored in you posrgres database are encrypted using the key stored in /home/ucrm/data/ucrm/data/encryption/crypto.key 
+**Note that if you want to migrate UCRM to another machine you need to migrate both data and postgres folder** because some sensitive data stored in you posrgres database are encrypted using the key stored in /home/ucrm/data/ucrm/data/encryption/crypto.key 
 This key is created once you set up either mailer password (in Settings > General > System > Mailer) or a device password (in Network > Devices)
 
 ### Database backup
