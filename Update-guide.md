@@ -1,7 +1,5 @@
 This script updates UCRM docker containers to the latest version.
 
-If you have PostgreSQL data in container, this script will try to extract it out and create a new container with `volume` option in `docker-compose.yml`.
-
 ## Ubuntu 16.04 (LTS)
 
 Run this command as user with enabled `sudo`, in the location of `docker-compose.yml` file (probably `/home/ucrm`).
