@@ -5,7 +5,7 @@ This script updates UCRM docker containers to the latest version.
 Run this command as user with enabled `sudo`, in the location of `docker-compose.yml` file (probably `/home/ucrm`).
 
     cd /home/ucrm
-    curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/update.sh | sudo bash | sudo tee migrate.log
+    curl -fsSL https://raw.githubusercontent.com/U-CRM/billing/master/update.sh | sudo bash | sudo tee update.log
 
 ## Debian 8.4
 
